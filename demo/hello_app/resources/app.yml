@@ -1,7 +1,7 @@
 resources:
   apps:
     hello_app:
-      name: hello-app
+      name: hello-app-jacek
       description: Hello-world app on NYC taxi data
       source_code_path: ../src/app
       resources:

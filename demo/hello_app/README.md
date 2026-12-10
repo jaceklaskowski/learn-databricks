@@ -6,10 +6,12 @@ A hello-world [Databricks App](https://docs.databricks.com/aws/en/dev-tools/data
 
 ## Deploy and Run
 
+Replace `<profile>` with your Databricks CLI profile.
+
 ```shell
-databricks bundle deploy -p free_edition
-databricks bundle run hello_app_pipeline -p free_edition
-databricks bundle run hello_app -p free_edition
+databricks bundle deploy -p <profile>
+databricks bundle run hello_app_pipeline -p <profile>
+databricks bundle run hello_app -p <profile>
 ```
 
 `bundle summary` shows the app URL.
@@ -17,5 +19,5 @@ databricks bundle run hello_app -p free_edition
 ## Clean Up
 
 ```shell
-databricks bundle destroy -p free_edition
+databricks bundle destroy -p <profile>
 ```

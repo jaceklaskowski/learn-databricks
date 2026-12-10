@@ -3,7 +3,9 @@ bundle:
   name: hello_app
 
 include:
-  - resources/*.yml
+  - resources/app.yml
+  - resources/pipeline.yml
+  - resources/schema.yml
 
 variables:
   catalog:
@@ -21,3 +23,10 @@ targets:
     default: true
     workspace:
       host: https://dbc-d3ac5cda-94e0.cloud.databricks.com
+
+  prod:
+    # A fake environment: replace the host before deploying
+    mode: production
+    workspace:
+      host: https://prod.example.cloud.databricks.com
+      root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/${bundle.name}/${bundle.target}
