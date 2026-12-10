@@ -1,3 +1,8 @@
+---
+name: demos-and-prs
+description: Conventions for this repo's Databricks bundle demos and pull requests. Use when creating or changing anything under demo/, or when creating a branch or pull request.
+---
+
 # Demos and pull requests
 
 ## Databricks bundles (`demo/`)
