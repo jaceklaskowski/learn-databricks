@@ -1,0 +1,20 @@
+resources:
+  apps:
+    hello_app:
+      name: hello-app
+      description: Hello-world app on NYC taxi data
+      source_code_path: ../src/app
+      resources:
+        - name: sql-warehouse
+          sql_warehouse:
+            id: ${var.warehouse_id}
+            permission: CAN_USE
+      config:
+        command: ["streamlit", "run", "app.py"]
+        env:
+          - name: DATABRICKS_WAREHOUSE_ID
+            value_from: sql-warehouse
+          - name: CATALOG
+            value: ${var.catalog}
+          - name: SCHEMA
+            value: ${resources.schemas.hello_app_schema.name}

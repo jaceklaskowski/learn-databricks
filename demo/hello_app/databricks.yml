@@ -1,0 +1,23 @@
+# Hello-world Databricks App on top of a Lakeflow Declarative Pipeline
+bundle:
+  name: hello_app
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: Unity Catalog catalog for the pipeline's tables
+    default: workspace
+  warehouse_id:
+    description: SQL warehouse the app queries
+    lookup:
+      warehouse: Serverless Starter Warehouse
+
+targets:
+  dev:
+    # Resources are prefixed with the user name
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-d3ac5cda-94e0.cloud.databricks.com

@@ -1,0 +1,10 @@
+resources:
+  schemas:
+    hello_app_schema:
+      catalog_name: ${var.catalog}
+      name: hello_app
+      grants:
+        - principal: ${resources.apps.hello_app.service_principal_client_id}
+          privileges:
+            - USE_SCHEMA
+            - SELECT

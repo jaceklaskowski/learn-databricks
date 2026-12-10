@@ -1,0 +1,11 @@
+resources:
+  pipelines:
+    hello_app_pipeline:
+      name: hello_app_pipeline
+      catalog: ${var.catalog}
+      schema: ${resources.schemas.hello_app_schema.name}
+      serverless: true
+      continuous: false
+      libraries:
+        - file:
+            path: ../src/pipeline/transformations.sql
