@@ -23,6 +23,4 @@ The audience wants high-quality technical content with a real-life reason to wat
 1. **Ask the organizer how it went**: what worked, what failed, how long each demo really took, and what the audience asked. Do not guess any of it.
 2. **Keep the lessons**: update this skill with what would change the next meetup, and add the audience's questions to `meetups/Ideas for Future Events.ipynb`.
 3. **Clean up the notebook**: delete the "Before we start" list and resolve every leftover `FIXME`.
-4. **Finish the pull request**: once the organizer agrees, mark it as ready for review and get it merged.
-
-For branches and pull requests, follow the `demos-and-prs` skill.
+4. **Finish the pull request**: once the organizer agrees, mark it as ready for review.
