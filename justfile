@@ -4,7 +4,7 @@ default:
     @just --list
 
 # Open the meetup notebook in JupyterLab (pass a path to open another one)
-notebook path="meetups/Meetup_2026_12_16.ipynb":
+notebook path="meetups/Meetup_2027_01_14.ipynb":
     uvx --from jupyterlab jupyter-lab "{{path}}"
 
 # Open the Databricks workspace UI in a browser (pass a CLI profile to use another one)
